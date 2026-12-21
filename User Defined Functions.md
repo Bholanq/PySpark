@@ -1,3 +1,5 @@
+UDFs are session Scoped
+
 @udf(returnType = floattype)
 - same  as python functions 
 	`@udf(returnType=FloatType())

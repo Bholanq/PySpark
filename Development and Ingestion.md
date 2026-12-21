@@ -63,3 +63,4 @@ Everything runs inside your own machine.
 There are no remote servers.
 
 [[RDDs]]
+[[Lakehouse Federation]]

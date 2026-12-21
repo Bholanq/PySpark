@@ -1,3 +1,5 @@
+[[Latest Updates]]
+
 Genie Code is  an AI data partner in Databricks that **integrates with Unity Catalog** to understand and operates across your entire data Ecosystem.
 
 - Deep integration with Unity Catalog for context awareness.

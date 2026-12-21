@@ -37,7 +37,7 @@ spark.conf.set("spark.sql.streaming.streaming.schemaInference" ,"True")
 df_batch = spark.read.format("json")\
 			.option("multiline","true")\
 			.option("inferschema","true")\
-			.load("add")
+			.load("address")
 			
 			
 json_schema = df_batch.schema
@@ -46,7 +46,7 @@ json_schema = df_batch.schema
 
 
 #stream read
-df = spark.readStreamr.format("json")\
+df = spark.readStreamer.format("json")\
 	.option("multiline",True)\
 	.schema(json_schema)\
 	 .option("cleanSource","archive")\

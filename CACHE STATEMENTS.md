@@ -27,4 +27,14 @@ the cached table is re-written only when we once again use that table.
 - **REFRESH FUNCTION** - refreshes cached function, the function isn't re-written unless its called again.
 	Used for UDFs.
 
-- 
+# CACHE VS TEMP TABLES
+
+## **Which should you use?**
+
+| Scenario                                               | Better choice                 |
+| ------------------------------------------------------ | ----------------------------- |
+| Running the same query repeatedly                      | Cache                         |
+| Reusing the same large dataset across multiple queries | Cache                         |
+| Storing an intermediate query result                   | Temporary table/view          |
+| Avoiding repeated expensive joins and transformations  | Cache the intermediate result |
+| Query runs only once                                   | Neither necessarily helps     |

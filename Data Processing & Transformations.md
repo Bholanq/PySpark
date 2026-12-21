@@ -49,15 +49,15 @@ INSERT *;
 
 # COPY INTO vs UNLOAD
 
-|Feature|COPY INTO|UNLOAD|
-|---|---|---|
-|Direction|Into Databricks|Out of Databricks|
-|Source|Files|Tables / Queries|
-|Destination|Delta Table|External Storage|
-|Incremental File Tracking|✅|❌|
-|Supports SQL Query|❌|✅|
-|Typical Layer|Bronze ingestion|Data sharing/export|
-|Deduplicates files|✅|❌|
+| Feature                   | COPY INTO        | UNLOAD              |
+| ------------------------- | ---------------- | ------------------- |
+| Direction                 | Into Databricks  | Out of Databricks   |
+| Source                    | Files            | Tables / Queries    |
+| Destination               | Delta Table      | External Storage    |
+| Incremental File Tracking | ✅                | ❌                   |
+| Supports SQL Query        | ❌                | ✅                   |
+| Typical Layer             | Bronze ingestion | Data sharing/export |
+| Deduplicates files        | ✅                | ❌                   |
 ## COPY INTO
 
 You receive daily sales files.
